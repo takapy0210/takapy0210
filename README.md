@@ -35,6 +35,7 @@
 
 ## 📝 Recent Blogs posts
 <!-- BLOG-POST-LIST:START -->
+- [生成AIで作られたドキュメントを読むのはつらいよ](https://www.takapy.work/entry/2026/12/01/093137)
 - [「お手隙でお願いします」の期待値について](https://www.takapy.work/entry/2025/12/19/094719)
 - [BigQuery remote MCP serverをClaudeから使っておすすめマンションを教えてもらう](https://www.takapy.work/entry/2025/12/15/122441)
 - [育休の振り返り](https://www.takapy.work/entry/2025/12/05/115737)
@@ -44,7 +45,6 @@
 - [予期的UXという概念がとてもしっくりきた話](https://www.takapy.work/entry/2023/12/17/082733)
 - [FastAPIで特定エンドポイント（Path）のログを出力しない方法](https://www.takapy.work/entry/2023/07/31/181315)
 - [2022年の振り返り](https://www.takapy.work/entry/2022/12/19/015230)
-- [Luigiを使って機械学習パイプラインを構築する3つのメリット](https://www.takapy.work/entry/2022/03/22/170413)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🚀 Social Links
